@@ -1,30 +1,32 @@
 # Kevin Clark
 
-**I lead AI strategy and business transformation at a professional services firm, where I also manage two strategic client relationships.**
+**I lead internal AI strategy and transformation at a professional services firm. I also serve as Lead Client Partner for two global professional services firms.**
 
-I work with senior executives and delivery teams to understand what clients need, where the experience falls short and which changes would make the biggest difference. I turn those conversations into investment recommendations and design AI solutions around the way people work.
+## Internal AI strategy and transformation
 
-## How I lead transformation
+As Director of AI Strategy & Deployment, I advise our CEO and board on where to invest in AI. I chair our cross-functional AI Task Force and work with employees to understand where work slows down, redesign processes and decide what to build, buy or expand.
 
-As Director of AI Strategy & Deployment, I chair our cross-functional AI Task Force and advise the CEO and board on where to invest. As Lead Client Partner, I work with executive sponsors and five delivery teams to shape client programs, renewals and growth.
+I’ve evaluated 20+ use cases and led 10+ pilots, with implementations complete or underway across five departments. I design how AI agents, existing systems and human review fit together. I also developed our first AI governance policy with senior leaders and led our company-wide Microsoft Copilot rollout and training.
 
-- **Customer discovery.** I interview executives and use their feedback to shape advisory boards and roundtables around decisions they face. I’ve helped build about 15 executive communities and advisory boards.
-- **Investment decisions.** I’ve evaluated 20+ use cases and led 10+ pilots to determine which solutions to build, buy or expand. I look at how much sooner we can deliver for a client and how much capacity teams actually regain.
-- **Solution architecture and adoption.** I design how people, AI agents and existing systems work together, including where human review matters. I also developed our first AI governance policy with senior leaders and led the firmwide Microsoft Copilot rollout and training.
+When I report results to the board, I distinguish time saved on a single task from the capacity a team actually gains across the entire process.
 
-## Selected transformation projects
+## Strategic client leadership
+
+As Lead Client Partner, I manage executive relationships, account strategy, renewals and growth. I work with senior stakeholders to understand their priorities and coordinate five delivery teams across the two accounts. My client work includes executive communities and advisory boards where business leaders discuss shared challenges and give feedback on their needs.
+
+## Internal transformation projects
 
 ### Launching executive communities sooner
 
-Clients used to wait about 60 days for a new executive community to launch. Finding prospective members alone took roughly 30 days. I helped redesign the process so one person can review AI-assisted research and complete sourcing in under three days, with less than two hours of hands-on work. That helped bring **launch time down from 60 days to 10**.
+Finding prospective members used to take our team roughly 30 days and at least 40 hours of research. I helped redesign the process so one person can review AI-assisted research and complete sourcing in under three days, with less than two hours of hands-on work. That helped bring **launch time down from 60 days to 10**.
 
-### Shaping roundtables around customer needs
+### Preparing for executive roundtables
 
-Our firm conducts more than 5,000 executive interviews a year. I designed a workflow that turns those conversations into tailored agendas and facilitation guides, so moderators can connect each discussion to the questions participants raised. I estimate our teams save **at least 25% of their time across delivery activities**.
+Our firm conducts more than 5,000 executive interviews a year. I designed an internal workflow that turns transcripts into briefs, tailored agendas and facilitation guides so our moderators can focus discussions on the questions participants raised. I estimate our teams save **at least 25% of their time across delivery activities**.
 
 ### Connecting outreach to enrollment
 
-I integrated Superhuman with Salesforce so client teams can follow an executive’s progress from the first invitation through scheduling and enrollment, with outreach logged automatically.
+I integrated Superhuman with Salesforce so our staff can follow an executive’s progress from the first invitation through scheduling and enrollment, with outreach logged automatically.
 
 ## What I build
 
