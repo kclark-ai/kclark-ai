@@ -1,40 +1,34 @@
 # Kevin Clark
 
-**I lead enterprise AI strategy and transformation, helping organizations determine where to invest in AI, how to redesign operations, and how to measure business impact.**
+**I lead AI strategy and business transformation at a professional services firm, where I also manage two strategic client relationships.**
 
-My work spans AI strategy, governance, operating model design, technology investment, organizational change, and enterprise deployment. I advise executive leadership and the board on transformation priorities while remaining directly involved in building the agents, integrations, and workflows that bring those strategies to life.
+I work with senior executives and delivery teams to understand what clients need, where the experience falls short and which changes would make the biggest difference. I turn those conversations into investment recommendations and design AI solutions around the way people work.
 
-I approach AI transformation by starting with the business problem, examining how work gets done, and redesigning the underlying process before introducing technology.
+## How I lead transformation
 
-**The measure of a successful AI deployment is whether it changes how the business operates.**
+As Director of AI Strategy & Deployment, I chair our cross-functional AI Task Force and advise the CEO and board on where to invest. As Lead Client Partner, I work with executive sponsors and five delivery teams to shape client programs, renewals and growth.
 
-## What I lead
+- **Customer discovery.** I interview executives and use their feedback to shape advisory boards and roundtables around decisions they face. I’ve helped build about 15 executive communities and advisory boards.
+- **Investment decisions.** I’ve evaluated 20+ use cases and led 10+ pilots to determine which solutions to build, buy or expand. I look at how much sooner we can deliver for a client and how much capacity teams actually regain.
+- **Solution architecture and adoption.** I design how people, AI agents and existing systems work together, including where human review matters. I also developed our first AI governance policy with senior leaders and led the firmwide Microsoft Copilot rollout and training.
 
-As Director of AI Strategy & Deployment at a 75-person professional services firm, I chair our AI Task Force. I also lead two strategic client relationships, which gives me a close view of how changes to our internal processes affect client delivery.
+## Selected transformation projects
 
-I interview teams about where work stalls, rank use cases by business value and run 30- to 60-day pilots to decide what to build, buy or expand. So far, I’ve evaluated **20+ use cases**, piloted **10+ solutions** and built **30+ agents**, with rollouts complete or underway across five departments.
+### Launching executive communities sooner
 
-I wrote our first AI governance and risk policy with senior leaders, led the company-wide Microsoft Copilot rollout and built the training program employees use to put those tools to work.
+Clients used to wait about 60 days for a new executive community to launch. Finding prospective members alone took roughly 30 days. I helped redesign the process so one person can review AI-assisted research and complete sourcing in under three days, with less than two hours of hands-on work. That helped bring **launch time down from 60 days to 10**.
 
-## Selected Transformation Projects
+### Shaping roundtables around customer needs
 
-### Executive sourcing
+Our firm conducts more than 5,000 executive interviews a year. I designed a workflow that turns those conversations into tailored agendas and facilitation guides, so moderators can connect each discussion to the questions participants raised. I estimate our teams save **at least 25% of their time across delivery activities**.
 
-Finding potential members for a new executive community used to take about 30 days and at least 40 hours of research. I helped redesign that process using Clay, custom GPTs, ZoomInfo and RocketReach, with a person reviewing the results. Today, one person can finish sourcing in under three days with less than two hours of hands-on work. That helped bring the full launch timeline down **from 60 days to 10**.
+### Connecting outreach to enrollment
 
-### Executive interview analysis
-
-Our firm conducts 5,000+ executive interviews a year. I built agents that turn transcripts into client briefs, roundtable agendas and facilitation guides tailored to participants’ interests. I estimate these tools save our teams at least 25% of their time across delivery activities.
-
-### Email and CRM workflows
-
-I connected Superhuman to Salesforce through its API so teams can follow an executive from the first invitation through scheduling and enrollment without manually logging each interaction.
+I integrated Superhuman with Salesforce so client teams can follow an executive’s progress from the first invitation through scheduling and enrollment, with outreach logged automatically.
 
 ## What I build
 
-I build AI agents that turn interviews into client deliverables and API integrations that connect email, scheduling and CRM records.
-
-Outside work, I built an interactive map of U.S. data centers that brings together ownership, power and water-use data, and a trading application that uses the Alpaca API to test strategies with paper trading.
+I’ve built 30+ AI agents, including tools for interview analysis and client reporting. Outside work, I built an interactive map of U.S. data centers that brings together ownership, power and water-use data, and a trading application that uses the Alpaca API to test strategies with paper trading.
 
 ## Technology stack
 
